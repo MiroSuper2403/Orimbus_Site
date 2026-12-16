@@ -28,7 +28,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-family:'Courier New', Courier, monospace;
             background-color: var(--bg);
             color: var(--text);
             line-height: 1.65;
@@ -526,27 +526,32 @@
                     <h2 data-i18n="prod_title">Продукты</h2>
                     <div class="card">
                         <p data-i18n="prod_desc">Здесь наши игры, проекты и музыкальные треки.</p>
-<button onclick="let m=document.getElementById('orimbusModal');document.body.appendChild(m);m.style.display='flex';if(!window._orbSync){window._orbSync=setInterval(()=>{let r=[...document.querySelectorAll('*')].find(e=>e.style.transform&&e.style.transform.includes('rotate'));if(r)m.firstElementChild.style.transform=r.style.transform+' translateZ(60px)';},16)}" style="background:#2b2b2b;color:#fff;border:2px solid #555;border-bottom:6px solid #111;border-radius:10px;padding:12px 24px;font-size:16px;font-weight:bold;cursor:pointer;transform:translateZ(20px)">Описание...</button>
+                        <button onclick="let m=document.getElementById('orimbusModal');document.body.appendChild(m);m.style.display='flex';if(!window._orbSync){window._orbSync=setInterval(()=>{let r=[...document.querySelectorAll('*')].find(e=>e.style.transform&&e.style.transform.includes('rotate'));if(r)m.firstElementChild.style.transform=r.style.transform+' translateZ(60px)';},16)}" style="background:#2b2b2b;color:#fff;border:2px solid #555;border-bottom:6px solid #111;border-radius:10px;padding:12px 24px;font-size:16px;font-weight:bold;cursor:pointer;transform:translateZ(20px)">Описание...</button>
 
-<div id="orimbusModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);justify-content:center;align-items:center;z-index:99999;perspective:1000px">
-  <div style="background:#1c1c1c;color:#fff;border:2px solid #2ecc71;border-bottom:8px solid #145a32;border-radius:14px;padding:24px;max-width:500px;width:90%;max-height:85vh;overflow-y:auto;box-shadow:0 30px 60px rgba(0,0,0,0.9);text-align:left">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:15px">
-      <h2 style="margin:0;color:#2ecc71">Egg Knifer! - Версия 0.1</h2>
-      <button onclick="document.getElementById('orimbusModal').style.display='none'" style="background:#333;color:#fff;border:1px solid #555;border-bottom:4px solid #111;border-radius:6px;padding:5px 12px;cursor:pointer">✕</button>
-    </div>
-    <h3>Описание</h3>
-    <p>Самая первая игра на этом сайте! Шутер-хоррор 3D от первого/третьего лиц с мультиплеером</p>
-    <h3>Девлоги</h3>
-    <details style="background:#262626;padding:10px;border-radius:8px;margin-bottom:10px;border:1px solid #3a3a3a">
-      <summary style="cursor:pointer"><b>v0.1 — Первый билд</b></summary>
-      <p style="margin-top:8px">Спустя несколько дней кропотливой работы, я наконец-то добился рабочего, если его так назвать можно, результата - работает всё, но ошибки вылезти могут. Мультиплеер не проверял - проверю с Secret Di</p>
-    </details>
-    <div style="margin-top:20px">
-      <a href="game.zip" download><button style="background:#2e7d32;color:#fff;border:none;border-bottom:5px solid #1b5e20;border-radius:8px;padding:10px 20px;font-weight:bold;cursor:pointer">Скачать игру (ZIP)</button></a>
-    </div>
-  </div>
-</div>
-
+                        <div id="orimbusModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);justify-content:center;align-items:center;z-index:99999;perspective:1000px">
+                        <div style="background:#1c1c1c;color:#fff;border:2px solid #2ecc71;border-bottom:8px solid #145a32;border-radius:14px;padding:24px;max-width:500px;width:90%;max-height:85vh;overflow-y:auto;box-shadow:0 30px 60px rgba(0,0,0,0.9);text-align:left">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:15px">
+                            <h2 style="margin:0;color:#2ecc71">Egg Knifer! - Версия 0.2</h2>
+                            <button onclick="document.getElementById('orimbusModal').style.display='none'" style="background:#333;color:#fff;border:1px solid #555;border-bottom:4px solid #111;border-radius:6px;padding:5px 12px;cursor:pointer">✕</button>
+                            </div>
+                            <h3>Описание</h3>
+                            <p>Самая первая игра на этом сайте! Шутер-хоррор 3D от первого/третьего лиц с мультиплеером</p>
+                            <h3>Девлоги</h3>
+                            <details style="background:#262626;padding:10px;border-radius:8px;margin-bottom:10px;border:1px solid #3a3a3a">
+                            <summary style="cursor:pointer"><b>0.1 — Первый билд</b></summary>
+                            <p style="margin-top:8px">Спустя несколько дней кропотливой работы, я наконец-то добился рабочего, если его так назвать можно, результата - работает всё, но ошибки вылезти могут, я не знаю. Мультиплеер не проверял.</p>
+                            <a href="egg_knifer.zip" download><button style="background:#2e7d32;color:#fff;border:none;border-bottom:5px solid #1b5e20;border-radius:8px;padding:10px 20px;font-weight:bold;cursor:pointer">Скачать игру, версия 0.1 (ZIP)</button></a>
+                            </details>
+                            <details style="background:#262626;padding:10px;border-radius:8px;margin-bottom:10px;border:1px solid #3a3a3a">
+                            <summary style="cursor:pointer"><b>0.2 — Второй билд</b></summary>
+                            <p style="margin-top:8px">Прошло ещё чуть-чуть времени, добавил новые карты - МЕГА-КАРТА и ТУННЕЛИ. Теперь можно прыгать в присяде, есть поддержка Android, и создан спец-режим "Мобайл" в "Настроить" для игры на мобильных устройвах. Также наконец-то я поправил передние полигоны, теперь игрок от третьего лица выглядит идеально!</p>
+                            <a href="egg_knifer_0.2.zip" download><button style="background:#2e7d32;color:#fff;border:none;border-bottom:5px solid #1b5e20;border-radius:8px;padding:10px 20px;font-weight:bold;cursor:pointer">Скачать игру, версия 0.2 (ZIP)</button></a>
+                            </details>
+                            <div style="margin-top:20px">
+                            <a href="egg_knifer_0.2.zip" download><button style="background:#2e7d32;color:#fff;border:none;border-bottom:5px solid #1b5e20;border-radius:8px;padding:10px 20px;font-weight:bold;cursor:pointer">Скачать игру, последняя версия (ZIP)</button></a>
+                            </div>
+                        </div>
+                        </div>
                         </div>
                         </div>
                     </div>
